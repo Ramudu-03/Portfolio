@@ -5,13 +5,13 @@ const greeting = document.getElementById("greeting");
 const hour = new Date().getHours();
 
 if (hour < 12) {
-    greeting.textContent = "Good morning, I am Ravi";
+    greeting.textContent = "Good morning, I am Ramudu";
 }
 else if (hour < 17) {
-    greeting.textContent = "Good afternoon, I am Ravi";
+    greeting.textContent = "Good afternoon, I am Ramudu";
 }
 else {
-    greeting.textContent = "Good evening, I am Ravi";
+    greeting.textContent = "Good evening, I am Ramudu";
 }
 
 
